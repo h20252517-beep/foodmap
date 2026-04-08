@@ -1,0 +1,5 @@
+{
+  "name": "맛있는 발견 (Tasty Discovery)",
+  "description": "AI 기반 맛집 추천 서비스. 당신의 취향과 기분에 맞는 최적의 맛집을 찾아드립니다.",
+  "requestFramePermissions": ["geolocation"]
+}
